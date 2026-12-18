@@ -1,46 +1,50 @@
-# Mind
+**Mind**
 
-**Mind** is a full-stack computational knowledge and simulation platform created by **Saifuddin Farooqui**, combining a symbolic and scientific computing Python backend (`SymPy`, `mpmath`, `SciPy`, `NumPy`, `FastAPI`) with an interactive React + TypeScript frontend (`KaTeX`, `Plotly`, `D3-Geo/TopoJSON`, HTML5 Canvas, and WebAudio DSP).
+**Live App: https://mind-cfrh.onrender.com/#/circuits**
 
-## Core Studios & Research Frontiers (A–Z)
+**Full-Stack Computational Knowledge Engine, Symbolic Mathematics Kernel & Real-Time STEM Simulator
+Crafted by Saifuddin Farooqui · Python (FastAPI, SymPy, SciPy, NumPy, mpmath) · React 18 · TypeScript · Docker · GitHub Actions CI/CD**
 
-- **Symbolic Engine & 4-Pillar Knowledge Explorer**: Exact algebra, calculus derivations, Taylor/Maclaurin/Fourier series, Riemann zeta, ODEs, matrices, units, stoichiometry, and arbitrary-precision constants (15, 50, or 100 digits).
-- **Interactive Electronics Lab**: 367 Falstad-class circuits solved live with Modified Nodal Analysis (MNA), Bode frequency sweep plotter, Digital Logic timing & truth-table analyzer, symbolic KCL/Thevenin steps, SPICE import/export, and 14 guided engineering quests.
-- **Physics, Linear Algebra & Math Frontiers Studios**: RK4 orbital mechanics & 3-body lensing, double pendulum, EM cyclotron, quantum tunneling wavepacket, Snell/lens optics, RREF/SVD/eigenvector morphs, Argand conformal maps, vector calculus ($\nabla f$, div, curl), Dijkstra/Kruskal graphs, K-Map synthesizer, and Markov chains.
-- **3D World Globe & Atlas**: Interactive 3D Orthographic Globe + 2D Natural Earth projection with live UTC Solar Day/Night terminator and geodesic distances.
-- **13 Graduate Research Frontiers (`A–Z`)**:
-  - **3D VSEPR & Titration Lab** (`#/chem`)
-  - **Biophysics Neuron (Hodgkin–Huxley) & Gray–Scott Morphogenesis** (`#/biophysics`)
-  - **Compressive Sensing ($L_1$ FISTA) & Morlet Wavelet Scalograms** (`#/sparse`)
-  - **Control $s$-Plane Pole–Zero & WebAudio Biquad DSP Studio** (`#/control`)
-  - **Convex Simplex Tableau, Markowitz Frontier & Edmonds–Karp Max-Flow** (`#/simplex`)
-  - **Mind Multi-Cell Chained Symbolic Notebook** (`#/notebook`)
-  - **Multi-Qubit Entanglement Circuit Composer** (`#/qcircuit`)
-  - **Neural Network & Adam Backpropagation Manifold Lab** (`#/neural`)
-  - **Real-Time 2D Navier–Stokes Fluids, Heat Diffusion & Chladni Plate** (`#/pde`)
-  - **Quantum Error Correction (Kraus Channels & $3\times 3$ Surface Code)** (`#/qec`)
-  - **Stochastic Calculus (Itô SDEs, Fokker–Planck & Black–Scholes Greeks)** (`#/stochastic`)
-  - **Tensor Calculus & General Relativity Curvature / Geodesics** (`#/tensor`)
-  - **Variational Mechanics (Euler–Lagrange / Noether) & 1D Schrödinger Eigensolver** (`#/variational`)
+**Core Capabilities**
+Symbolic Engine & 4-Pillar Knowledge Explorer: Exact algebra, step-by-step calculus derivations, Taylor/Maclaurin/Fourier series, Riemann zeta, ODEs, linear algebra (RREF, eigenvalues, SVD), unit conversions, stoichiometry, and arbitrary-precision evaluation (15, 50, or 100 digits).
+Interactive Electronics & Circuit Lab (Launch Live): 367 Falstad-class circuits solved live with Modified Nodal Analysis (MNA), AC Bode sweep plotter, Digital Logic timing & truth-table verifier, symbolic KCL/Thevenin analysis, SPICE import/export, and 14 engineering quests.
+Physics, Linear Algebra & Math Frontiers: Orbital mechanics & 3-body lensing, double pendulum phase space, EM cyclotron, quantum tunneling, Snell lens optics, eigenvector/SVD transformations, Argand conformal maps, vector calculus (∇f, div, curl), Dijkstra/Kruskal graphs, K-Map minimizer, and Markov chains.
+3D World Globe & Atlas: Interactive 3D Orthographic Globe & 2D Natural Earth vector map (D3-Geo, TopoJSON) with live UTC Solar Day/Night terminator and geodesics.
+**13 Research Frontiers (A–Z)**
+Frontier Workbench	Route	Core Methods & Models
+3D VSEPR & Titration Lab	#/chem	Rotatable 3D molecular geometry & acid–base titration curves
+Biophysics & Turing	#/biophysics	Hodgkin–Huxley spiking neuron ODEs & Gray–Scott morphogenesis
+Compressive L₁ & Wavelets	#/sparse	Sub-Nyquist L₁ (FISTA) sparse recovery & Morlet wavelets
+Control & Audio DSP	#/control	Draggable s-plane pole–zero root locus, Nyquist & WebAudio DSP
+Convex LP & Max-Flow	#/simplex	Simplex tableau stepper, shadow prices, Markowitz & Edmonds–Karp
+Mind Notebook Kernel	#/notebook	Multi-cell chained symbolic & numerical computation worksheets
+Multi-Qubit Composer	#/qcircuit	2–4 qubit quantum statevector gates, density matrices & entropy
+Neural Net & Backprop	#/neural	Live 2D MLP training, gradient flow & decision manifolds
+PDE & Fluid Tunnel	#/pde	Real-time 2D Navier–Stokes vorticity, heat diffusion & Chladni modes
+Quantum Error Correction	#/qec	Kraus/Lindblad decoherence channels & 3×3 surface-code decoding
+Stochastic & Options	#/stochastic	Itô SDE ensembles, Fokker–Planck PDEs & Black–Scholes Greeks
+Tensor & Relativity	#/tensor	Symbolic metric inverse, Christoffel/Riemann/Einstein tensors & geodesics
+Variational & Schrödinger	#/variational	SymPy Euler–Lagrange / Noether derivations & 1D SciPy eigensolver
+Tech Stack
+Backend & Compute: Python 3.11, FastAPI, Uvicorn, SymPy, SciPy, NumPy, mpmath, Pydantic
+Frontend & Visuals: React 18, TypeScript, Vite 6, KaTeX, Plotly, D3-Geo, TopoJSON, Lucide Icons, HTML5 Canvas, WebAudio API, PWA
+Testing & DevOps: Pytest (63 automated tests), Docker (multi-stage build), Render Blueprint, GitHub Actions CI/CD
 
-## Running Locally
+**Quick Start & Tests**
 
-```powershell
+Start both the FastAPI compute server (:8765) and Vite frontend (:5173):
+
 npm install
-pip install -r requirements.txt
-npm.cmd run dev
-```
+  pip install -r requirements.txt
+  npm run dev
 
-- **FastAPI Backend Kernel**: `http://127.0.0.1:8765` (`/api/health`, `/vendor/plotly.min.js`)
-- **Vite Frontend**: `http://127.0.0.1:5173`
+Run TypeScript typecheck, production bundle build, and all 63 automated backend tests:
 
-## Verification
+npm run build
+  python -m pytest tests/test_engine.py -v
+  
+**Cloud Deployment**
 
-```powershell
-npm.cmd run build
-python -m pytest tests/test_engine.py -v
-```
+Multi-stage Dockerfile compiles the React app into dist/ and runs FastAPI + Uvicorn on port 8765 (${PORT}) serving both /api/* and the frontend together. Push to GitHub to run GitHub Actions CI and auto-deploy via Render Blueprint.
 
-## Deploying from GitHub (Docker / Render Blueprint)
-
-When built (`npm run build`), FastAPI automatically serves both `/api/*` and the compiled `dist/` bundle from a single server on port `8765` (`${PORT}`). Push this repository to GitHub and deploy directly via [Dockerfile](Dockerfile) or [render.yaml](render.yaml) (with automated CI checks configured in [.github/workflows/ci.yml](.github/workflows/ci.yml)).
+Crafted by Saifuddin Farooqui · https://mind-cfrh.onrender.com/#/circuits
