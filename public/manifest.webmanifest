@@ -1,0 +1,17 @@
+{
+  "name": "Mind",
+  "short_name": "Mind",
+  "description": "Symbolic mathematics, 367 circuits, quantum labs, physics simulations, and interactive 3D world globe workbench.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "/mind-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
