@@ -1,6 +1,6 @@
 **Mind**
 
-**Live App: https://mind-cfrh.onrender.com/#/circuits**
+             **Live App: https://mind-cfrh.onrender.com/#/circuits**
 
 **Full-Stack Computational Knowledge Engine, Symbolic Mathematics Kernel & Real-Time STEM Simulator
 Crafted by Saifuddin Farooqui · Python (FastAPI, SymPy, SciPy, NumPy, mpmath) · React 18 · TypeScript · Docker · GitHub Actions CI/CD**
